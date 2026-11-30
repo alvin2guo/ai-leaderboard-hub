@@ -149,42 +149,42 @@
       "model_name": "DeepSeek V4.1 Flash 1017",
       "normalized_model_name": "deepseek-v4.1-flash-1017",
       "organization": "deepseek",
-      "score": 17900,
+      "score": 18000,
       "metrics": {
         "Rank": 1,
-        "Tokens Processed": "17.9T",
+        "Tokens Processed": "18T",
         "Change": "+1%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #1 | 处理总量: 17.9T | 环比变化: +1%"
+      "notes": "全球开发者调用量排名 #1 | 处理总量: 18T | 环比变化: +1%"
     },
     {
       "rank": 2,
       "model_name": "Hy4 flash",
       "normalized_model_name": "hy4-flash",
       "organization": "tencent",
-      "score": 3290,
+      "score": 3390,
       "metrics": {
         "Rank": 2,
-        "Tokens Processed": "3.29T",
-        "Change": "+42%",
+        "Tokens Processed": "3.39T",
+        "Change": "+47%",
         "Author": "tencent"
       },
-      "notes": "全球开发者调用量排名 #2 | 处理总量: 3.29T | 环比变化: +42%"
+      "notes": "全球开发者调用量排名 #2 | 处理总量: 3.39T | 环比变化: +47%"
     },
     {
       "rank": 3,
       "model_name": "DeepSeek V4.1 Flash",
       "normalized_model_name": "deepseek-v4.1-flash",
       "organization": "deepseek",
-      "score": 1790,
+      "score": 1820,
       "metrics": {
         "Rank": 3,
-        "Tokens Processed": "1.79T",
-        "Change": "+14%",
+        "Tokens Processed": "1.82T",
+        "Change": "+16%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #3 | 处理总量: 1.79T | 环比变化: +14%"
+      "notes": "全球开发者调用量排名 #3 | 处理总量: 1.82T | 环比变化: +16%"
     },
     {
       "rank": 4,
@@ -195,24 +195,24 @@
       "metrics": {
         "Rank": 4,
         "Tokens Processed": "1.66T",
-        "Change": "+32%",
+        "Change": "+29%",
         "Author": "z-ai"
       },
-      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.66T | 环比变化: +32%"
+      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.66T | 环比变化: +29%"
     },
     {
       "rank": 5,
       "model_name": "GPT-6 Luna",
       "normalized_model_name": "gpt-6-luna",
       "organization": "openai",
-      "score": 836,
+      "score": 857,
       "metrics": {
         "Rank": 5,
-        "Tokens Processed": "836B",
-        "Change": "+25%",
+        "Tokens Processed": "857B",
+        "Change": "+28%",
         "Author": "openai"
       },
-      "notes": "全球开发者调用量排名 #5 | 处理总量: 836B | 环比变化: +25%"
+      "notes": "全球开发者调用量排名 #5 | 处理总量: 857B | 环比变化: +28%"
     }
   ]
 }
