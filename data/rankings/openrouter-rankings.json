@@ -153,66 +153,66 @@
       "metrics": {
         "Rank": 1,
         "Tokens Processed": "18T",
-        "Change": "+1%",
+        "Change": "-2%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #1 | 处理总量: 18T | 环比变化: +1%"
+      "notes": "全球开发者调用量排名 #1 | 处理总量: 18T | 环比变化: -2%"
     },
     {
       "rank": 2,
       "model_name": "Hy4 flash",
       "normalized_model_name": "hy4-flash",
       "organization": "tencent",
-      "score": 3390,
+      "score": 3650,
       "metrics": {
         "Rank": 2,
-        "Tokens Processed": "3.39T",
-        "Change": "+47%",
+        "Tokens Processed": "3.65T",
+        "Change": "+56%",
         "Author": "tencent"
       },
-      "notes": "全球开发者调用量排名 #2 | 处理总量: 3.39T | 环比变化: +47%"
+      "notes": "全球开发者调用量排名 #2 | 处理总量: 3.65T | 环比变化: +56%"
     },
     {
       "rank": 3,
       "model_name": "DeepSeek V4.1 Flash",
       "normalized_model_name": "deepseek-v4.1-flash",
       "organization": "deepseek",
-      "score": 1820,
+      "score": 2000,
       "metrics": {
         "Rank": 3,
-        "Tokens Processed": "1.82T",
-        "Change": "+16%",
+        "Tokens Processed": "2T",
+        "Change": "+24%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #3 | 处理总量: 1.82T | 环比变化: +16%"
+      "notes": "全球开发者调用量排名 #3 | 处理总量: 2T | 环比变化: +24%"
     },
     {
       "rank": 4,
       "model_name": "GLM 5.3 Flash",
       "normalized_model_name": "glm-5.3-flash",
       "organization": "z-ai",
-      "score": 1660,
+      "score": 1620,
       "metrics": {
         "Rank": 4,
-        "Tokens Processed": "1.66T",
-        "Change": "+29%",
+        "Tokens Processed": "1.62T",
+        "Change": "+11%",
         "Author": "z-ai"
       },
-      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.66T | 环比变化: +29%"
+      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.62T | 环比变化: +11%"
     },
     {
       "rank": 5,
-      "model_name": "GPT-6 Luna",
-      "normalized_model_name": "gpt-6-luna",
-      "organization": "openai",
-      "score": 857,
+      "model_name": "Claude Opus 5.5",
+      "normalized_model_name": "claude-opus-5.5",
+      "organization": "anthropic",
+      "score": 1040,
       "metrics": {
         "Rank": 5,
-        "Tokens Processed": "857B",
-        "Change": "+28%",
-        "Author": "openai"
+        "Tokens Processed": "1.04T",
+        "Change": "+59%",
+        "Author": "anthropic"
       },
-      "notes": "全球开发者调用量排名 #5 | 处理总量: 857B | 环比变化: +28%"
+      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.04T | 环比变化: +59%"
     }
   ]
 }

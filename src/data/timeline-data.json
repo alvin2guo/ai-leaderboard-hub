@@ -2353,8 +2353,8 @@
             "normalized_name": "hy4-flash",
             "org": "tencent",
             "orgType": "tencent",
-            "score": 3390,
-            "scoreDisplay": "3390"
+            "score": 3650,
+            "scoreDisplay": "3650"
           },
           {
             "rank": 3,
@@ -2362,8 +2362,8 @@
             "normalized_name": "deepseek-v4.1-flash",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 1820,
-            "scoreDisplay": "1820"
+            "score": 2000,
+            "scoreDisplay": "2000"
           },
           {
             "rank": 4,
@@ -2371,17 +2371,17 @@
             "normalized_name": "glm-5.3-flash",
             "org": "z-ai",
             "orgType": "zhipu",
-            "score": 1660,
-            "scoreDisplay": "1660"
+            "score": 1620,
+            "scoreDisplay": "1620"
           },
           {
             "rank": 5,
-            "name": "GPT-6 Luna",
-            "normalized_name": "gpt-6-luna",
-            "org": "openai",
-            "orgType": "openai",
-            "score": 857,
-            "scoreDisplay": "857"
+            "name": "Claude Opus 5.5",
+            "normalized_name": "claude-opus-5.5",
+            "org": "anthropic",
+            "orgType": "anthropic",
+            "score": 1040,
+            "scoreDisplay": "1040"
           }
         ]
       }
