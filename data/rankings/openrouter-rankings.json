@@ -149,70 +149,70 @@
       "model_name": "DeepSeek V4.1 Flash 1017",
       "normalized_model_name": "deepseek-v4.1-flash-1017",
       "organization": "deepseek",
-      "score": 12700,
+      "score": 12600,
       "metrics": {
         "Rank": 1,
-        "Tokens Processed": "12.7T",
-        "Change": "-26%",
+        "Tokens Processed": "12.6T",
+        "Change": "-23%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #1 | 处理总量: 12.7T | 环比变化: -26%"
+      "notes": "全球开发者调用量排名 #1 | 处理总量: 12.6T | 环比变化: -23%"
     },
     {
       "rank": 2,
       "model_name": "DeepSeek V4.1 Flash",
       "normalized_model_name": "deepseek-v4.1-flash",
       "organization": "deepseek",
-      "score": 2020,
+      "score": 2000,
       "metrics": {
         "Rank": 2,
-        "Tokens Processed": "2.02T",
-        "Change": "-9%",
+        "Tokens Processed": "2T",
+        "Change": "-6%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #2 | 处理总量: 2.02T | 环比变化: -9%"
+      "notes": "全球开发者调用量排名 #2 | 处理总量: 2T | 环比变化: -6%"
     },
     {
       "rank": 3,
       "model_name": "GLM 5.3 Flash",
       "normalized_model_name": "glm-5.3-flash",
       "organization": "z-ai",
-      "score": 1690,
+      "score": 1800,
       "metrics": {
         "Rank": 3,
-        "Tokens Processed": "1.69T",
-        "Change": "-1%",
+        "Tokens Processed": "1.8T",
+        "Change": "+5%",
         "Author": "z-ai"
       },
-      "notes": "全球开发者调用量排名 #3 | 处理总量: 1.69T | 环比变化: -1%"
+      "notes": "全球开发者调用量排名 #3 | 处理总量: 1.8T | 环比变化: +5%"
     },
     {
       "rank": 4,
       "model_name": "Hy4 flash",
       "normalized_model_name": "hy4-flash",
       "organization": "tencent",
-      "score": 1500,
+      "score": 1490,
       "metrics": {
         "Rank": 4,
-        "Tokens Processed": "1.5T",
-        "Change": "-13%",
+        "Tokens Processed": "1.49T",
+        "Change": "-14%",
         "Author": "tencent"
       },
-      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.5T | 环比变化: -13%"
+      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.49T | 环比变化: -14%"
     },
     {
       "rank": 5,
       "model_name": "Claude Opus 5.5",
       "normalized_model_name": "claude-opus-5.5",
       "organization": "anthropic",
-      "score": 1440,
+      "score": 1380,
       "metrics": {
         "Rank": 5,
-        "Tokens Processed": "1.44T",
-        "Change": "+4%",
+        "Tokens Processed": "1.38T",
+        "Change": "-5%",
         "Author": "anthropic"
       },
-      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.44T | 环比变化: +4%"
+      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.38T | 环比变化: -5%"
     }
   ]
 }
