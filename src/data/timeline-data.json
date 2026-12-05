@@ -1412,8 +1412,8 @@
         ]
       },
       {
-        "id": "2026-12-04",
-        "dateDisplay": "2026.12.04",
+        "id": "2026-12-05",
+        "dateDisplay": "2026.12.05",
         "monthKey": "2026-12",
         "label": "最新",
         "isKeyTick": false,
@@ -1998,8 +1998,8 @@
         ]
       },
       {
-        "id": "2026-12-04",
-        "dateDisplay": "2026.12.04",
+        "id": "2026-12-05",
+        "dateDisplay": "2026.12.05",
         "monthKey": "2026-12",
         "label": "最新",
         "isKeyTick": false,
@@ -2251,8 +2251,8 @@
         ]
       },
       {
-        "id": "2026-12-04",
-        "dateDisplay": "2026.12.04",
+        "id": "2026-12-05",
+        "dateDisplay": "2026.12.05",
         "monthKey": "2026-12",
         "label": "最新",
         "isKeyTick": false,
@@ -2263,8 +2263,8 @@
             "normalized_name": "deepseek-v4.1-flash-1017",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 111000,
-            "scoreDisplay": "111000"
+            "score": 107000,
+            "scoreDisplay": "107000"
           },
           {
             "rank": 2,
@@ -2272,8 +2272,8 @@
             "normalized_name": "hy4-flash",
             "org": "tencent",
             "orgType": "tencent",
-            "score": 16100,
-            "scoreDisplay": "16100"
+            "score": 13700,
+            "scoreDisplay": "13700"
           },
           {
             "rank": 3,
@@ -2281,8 +2281,8 @@
             "normalized_name": "deepseek-v4.1-flash",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 13300,
-            "scoreDisplay": "13300"
+            "score": 13400,
+            "scoreDisplay": "13400"
           },
           {
             "rank": 4,
@@ -2290,8 +2290,8 @@
             "normalized_name": "glm-5.3-flash",
             "org": "z-ai",
             "orgType": "zhipu",
-            "score": 11700,
-            "scoreDisplay": "11700"
+            "score": 12200,
+            "scoreDisplay": "12200"
           },
           {
             "rank": 5,
@@ -2299,8 +2299,8 @@
             "normalized_name": "claude-opus-5.5",
             "org": "anthropic",
             "orgType": "anthropic",
-            "score": 7830,
-            "scoreDisplay": "7830"
+            "score": 8180,
+            "scoreDisplay": "8180"
           },
           {
             "rank": 6,
@@ -2308,8 +2308,8 @@
             "normalized_name": "gpt-6-luna",
             "org": "openai",
             "orgType": "openai",
-            "score": 7160,
-            "scoreDisplay": "7160"
+            "score": 7290,
+            "scoreDisplay": "7290"
           },
           {
             "rank": 7,
@@ -2317,26 +2317,26 @@
             "normalized_name": "minimax-m3.1-flash",
             "org": "minimax",
             "orgType": "other",
-            "score": 4860,
-            "scoreDisplay": "4860"
+            "score": 4800,
+            "scoreDisplay": "4800"
           },
           {
             "rank": 8,
-            "name": "Gemini 4 Neon",
-            "normalized_name": "gemini-4-neon",
-            "org": "google",
-            "orgType": "google",
-            "score": 4540,
-            "scoreDisplay": "4540"
-          },
-          {
-            "rank": 9,
             "name": "Kimi K3.1 Pro",
             "normalized_name": "kimi-k3.1-pro",
             "org": "moonshotai",
             "orgType": "kimi",
-            "score": 4490,
-            "scoreDisplay": "4490"
+            "score": 4760,
+            "scoreDisplay": "4760"
+          },
+          {
+            "rank": 9,
+            "name": "Gemini 4 Neon",
+            "normalized_name": "gemini-4-neon",
+            "org": "google",
+            "orgType": "google",
+            "score": 4610,
+            "scoreDisplay": "4610"
           },
           {
             "rank": 10,
@@ -2344,8 +2344,8 @@
             "normalized_name": "nemotron-3-ultra-free",
             "org": "nvidia",
             "orgType": "nvidia",
-            "score": 4430,
-            "scoreDisplay": "4430"
+            "score": 4560,
+            "scoreDisplay": "4560"
           },
           {
             "rank": 1,
@@ -2353,26 +2353,26 @@
             "normalized_name": "deepseek-v4.1-flash-1017",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 11800,
-            "scoreDisplay": "11800"
+            "score": 7520,
+            "scoreDisplay": "7520"
           },
           {
             "rank": 2,
-            "name": "GLM 5.3 Flash",
-            "normalized_name": "glm-5.3-flash",
-            "org": "z-ai",
-            "orgType": "zhipu",
-            "score": 2030,
-            "scoreDisplay": "2030"
-          },
-          {
-            "rank": 3,
             "name": "DeepSeek V4.1 Flash",
             "normalized_name": "deepseek-v4.1-flash",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 1890,
-            "scoreDisplay": "1890"
+            "score": 1650,
+            "scoreDisplay": "1650"
+          },
+          {
+            "rank": 3,
+            "name": "GLM 5.3 Flash",
+            "normalized_name": "glm-5.3-flash",
+            "org": "z-ai",
+            "orgType": "zhipu",
+            "score": 1430,
+            "scoreDisplay": "1430"
           },
           {
             "rank": 4,
@@ -2380,8 +2380,8 @@
             "normalized_name": "claude-opus-5.5",
             "org": "anthropic",
             "orgType": "anthropic",
-            "score": 1330,
-            "scoreDisplay": "1330"
+            "score": 1160,
+            "scoreDisplay": "1160"
           },
           {
             "rank": 5,
@@ -2389,8 +2389,8 @@
             "normalized_name": "gpt-6-luna",
             "org": "openai",
             "orgType": "openai",
-            "score": 1210,
-            "scoreDisplay": "1210"
+            "score": 898,
+            "scoreDisplay": "898"
           }
         ]
       }
