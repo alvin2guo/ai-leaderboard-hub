@@ -1,6 +1,6 @@
 {
   "source_id": "artificial-analysis",
-  "snapshot_date": "2026-12-08",
+  "snapshot_date": "2026-12-09",
   "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
   "raw_notes": "直接实时提取自 Artificial Analysis 官方 Intelligence Index v5.0.1 评测基准页 (https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index)，涵盖知识、代码、科学与通用知识 9 大项评测套件，收录 30 款模型。",
   "models": [
@@ -13,12 +13,7 @@
       "metrics": {
         "Intelligence Index": 65,
         "Exact Index": 64.77,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 110,
-        "Price ($ In/Out 1M)": "$8/$40",
-        "HLE-Diamond": 80.2,
-        "Terminal-Bench 4.0": 59.6,
-        "FrontierCode 2.0": 48.8
+        "Reasoning Effort": "max"
       },
       "notes": "机构: Anthropic | 评级: Max, Default Fallback | 准确分: 64.77"
     },
@@ -31,12 +26,7 @@
       "metrics": {
         "Intelligence Index": 62,
         "Exact Index": 62.19,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 38.3,
-        "Price ($ In/Out 1M)": "$8/$40",
-        "HLE-Diamond": 72.2,
-        "Terminal-Bench 4.0": 64.1,
-        "FrontierCode 2.0": 45.4
+        "Reasoning Effort": "max"
       },
       "notes": "机构: OpenAI | 评级: Max | 准确分: 62.19"
     },
@@ -49,12 +39,7 @@
       "metrics": {
         "Intelligence Index": 62,
         "Exact Index": 61.55,
-        "Reasoning Effort": "xhigh",
-        "Speed (t/s)": 90.2,
-        "Price ($ In/Out 1M)": "$3/$15",
-        "HLE-Diamond": 71.3,
-        "Terminal-Bench 4.0": 63.6,
-        "FrontierCode 2.0": 44.4
+        "Reasoning Effort": "xhigh"
       },
       "notes": "机构: Google | 评级: Xhigh | 准确分: 61.55"
     },
@@ -67,12 +52,7 @@
       "metrics": {
         "Intelligence Index": 60,
         "Exact Index": 60.13,
-        "Reasoning Effort": "high",
-        "Speed (t/s)": 62.3,
-        "Price ($ In/Out 1M)": "$4/$20",
-        "HLE-Diamond": 69.1,
-        "Terminal-Bench 4.0": 65.2,
-        "FrontierCode 2.0": 40.6
+        "Reasoning Effort": "high"
       },
       "notes": "机构: Google | 评级: High | 准确分: 60.13"
     },
@@ -85,12 +65,7 @@
       "metrics": {
         "Intelligence Index": 59,
         "Exact Index": 59.12,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 117.1,
-        "Price ($ In/Out 1M)": "$4/$20",
-        "HLE-Diamond": 67.9,
-        "Terminal-Bench 4.0": 59.6,
-        "FrontierCode 2.0": 46.9
+        "Reasoning Effort": "max"
       },
       "notes": "机构: Anthropic | 评级: Max, Default Fallback | 准确分: 59.12"
     },
@@ -103,12 +78,7 @@
       "metrics": {
         "Intelligence Index": 57,
         "Exact Index": 57.26,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 61.8,
-        "Price ($ In/Out 1M)": "$2/$10",
-        "HLE-Diamond": 64,
-        "Terminal-Bench 4.0": 60.1,
-        "FrontierCode 2.0": 44.4
+        "Reasoning Effort": "max"
       },
       "notes": "机构: OpenAI | 评级: Max | 准确分: 57.26"
     },
@@ -121,12 +91,7 @@
       "metrics": {
         "Intelligence Index": 55,
         "Exact Index": 54.73,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 144.6,
-        "Price ($ In/Out 1M)": "$2/$10",
-        "HLE-Diamond": 53.3,
-        "Terminal-Bench 4.0": 63.6,
-        "FrontierCode 2.0": 41.9
+        "Reasoning Effort": "max"
       },
       "notes": "机构: Anthropic | 评级: Max, Default Fallback | 准确分: 54.73"
     },
@@ -139,12 +104,7 @@
       "metrics": {
         "Intelligence Index": 54,
         "Exact Index": 54.07,
-        "Reasoning Effort": "xhigh",
-        "Speed (t/s)": 172.9,
-        "Price ($ In/Out 1M)": "$1.5/$7.5",
-        "HLE-Diamond": 58.8,
-        "Terminal-Bench 4.0": 53.5,
-        "FrontierCode 2.0": 39
+        "Reasoning Effort": "xhigh"
       },
       "notes": "机构: Google | 评级: Xhigh | 准确分: 54.07"
     },
@@ -157,12 +117,7 @@
       "metrics": {
         "Intelligence Index": 51,
         "Exact Index": 51.39,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 62.2,
-        "Price ($ In/Out 1M)": "$1/$5",
-        "HLE-Diamond": 47.3,
-        "Terminal-Bench 4.0": 55.6,
-        "FrontierCode 2.0": 42.1
+        "Reasoning Effort": "max"
       },
       "notes": "机构: OpenAI | 评级: Max | 准确分: 51.39"
     },
@@ -175,10 +130,7 @@
       "metrics": {
         "Intelligence Index": 50,
         "Exact Index": 49.93,
-        "Reasoning Effort": "max",
-        "HLE-Diamond": 48.5,
-        "Terminal-Bench 4.0": 57.1,
-        "FrontierCode 2.0": 37.8
+        "Reasoning Effort": "max"
       },
       "notes": "机构: Meta | 评级: Max | 准确分: 49.93"
     },
@@ -191,11 +143,7 @@
       "metrics": {
         "Intelligence Index": 47,
         "Exact Index": 46.7,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 126.8,
-        "Price ($ In/Out 1M)": "$0.8/$3.1",
-        "HLE-Diamond": 43.7,
-        "FrontierCode 2.0": 32.9
+        "Reasoning Effort": "max"
       },
       "notes": "机构: MiniMax | 评级: Max | 准确分: 46.7"
     },
@@ -208,12 +156,7 @@
       "metrics": {
         "Intelligence Index": 47,
         "Exact Index": 46.55,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 33.6,
-        "Price ($ In/Out 1M)": "$2/$10",
-        "HLE-Diamond": 37.3,
-        "Terminal-Bench 4.0": 67.2,
-        "FrontierCode 2.0": 25.5
+        "Reasoning Effort": "max"
       },
       "notes": "机构: Kimi | 评级: max | 准确分: 46.55"
     },
@@ -226,12 +169,7 @@
       "metrics": {
         "Intelligence Index": 44,
         "Exact Index": 43.73,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 84.6,
-        "Price ($ In/Out 1M)": "$4/$20",
-        "HLE-Diamond": 39,
-        "Terminal-Bench 4.0": 52,
-        "FrontierCode 2.0": 27.9
+        "Reasoning Effort": "max"
       },
       "notes": "机构: Meta | 评级: Max | 准确分: 43.73"
     },
@@ -244,12 +182,7 @@
       "metrics": {
         "Intelligence Index": 43,
         "Exact Index": 42.79,
-        "Reasoning Effort": "xhigh",
-        "Speed (t/s)": 91.2,
-        "Price ($ In/Out 1M)": "$1.5/$4.5",
-        "HLE-Diamond": 44.9,
-        "Terminal-Bench 4.0": 48.5,
-        "FrontierCode 2.0": 26.5
+        "Reasoning Effort": "xhigh"
       },
       "notes": "机构: Alibaba | 评级: xhigh | 准确分: 42.79"
     },
@@ -262,11 +195,7 @@
       "metrics": {
         "Intelligence Index": 42,
         "Exact Index": 41.68,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 94.5,
-        "Price ($ In/Out 1M)": "$1.4/$4.4",
-        "HLE-Diamond": 36.9,
-        "FrontierCode 2.0": 28.2
+        "Reasoning Effort": "max"
       },
       "notes": "机构: Z AI | 评级: Max | 准确分: 41.68"
     },
@@ -279,48 +208,24 @@
       "metrics": {
         "Intelligence Index": 41,
         "Exact Index": 40.76,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 381.6,
-        "Price ($ In/Out 1M)": "$0.07/$0.35",
-        "HLE-Diamond": 29,
-        "FrontierCode 2.0": 29.7
+        "Reasoning Effort": "max"
       },
       "notes": "机构: Meta | 评级: Max | 准确分: 40.76"
     },
     {
       "rank": 17,
-      "model_name": "Step 5",
-      "normalized_model_name": "step-5",
-      "organization": "StepFun",
-      "score": 40,
-      "metrics": {
-        "Intelligence Index": 40,
-        "Exact Index": 40.4,
-        "Speed (t/s)": 115.2,
-        "Price ($ In/Out 1M)": "$1/$2.7",
-        "HLE-Diamond": 43.5,
-        "FrontierCode 2.0": 25.1
-      },
-      "notes": "机构: StepFun | 评级: standard | 准确分: 40.4"
-    },
-    {
-      "rank": 18,
       "model_name": "Amazon Ergo",
       "normalized_model_name": "amazon-ergo",
       "organization": "Amazon",
       "score": 38,
       "metrics": {
         "Intelligence Index": 38,
-        "Exact Index": 38.02,
-        "Speed (t/s)": 336.1,
-        "Price ($ In/Out 1M)": "$1/$3",
-        "HLE-Diamond": 20.5,
-        "FrontierCode 2.0": 28.8
+        "Exact Index": 38.02
       },
       "notes": "机构: Amazon | 评级: standard | 准确分: 38.02"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "model_name": "Claude Haiku 5.5 (max)",
       "normalized_model_name": "claude-haiku-5.5-max",
       "organization": "Anthropic",
@@ -328,17 +233,12 @@
       "metrics": {
         "Intelligence Index": 37,
         "Exact Index": 36.54,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 254.2,
-        "Price ($ In/Out 1M)": "$0.1/$0.5",
-        "HLE-Diamond": 29.6,
-        "Terminal-Bench 4.0": 32.8,
-        "FrontierCode 2.0": 34.9
+        "Reasoning Effort": "max"
       },
       "notes": "机构: Anthropic | 评级: Max | 准确分: 36.54"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "model_name": "Grok 4.7 (xhigh)",
       "normalized_model_name": "grok-4.7-xhigh",
       "organization": "SpaceXAI",
@@ -346,50 +246,36 @@
       "metrics": {
         "Intelligence Index": 35,
         "Exact Index": 35.37,
-        "Reasoning Effort": "xhigh",
-        "Speed (t/s)": 86.9,
-        "Price ($ In/Out 1M)": "$2/$6",
-        "HLE-Diamond": 23.2,
-        "Terminal-Bench 4.0": 25.8,
-        "FrontierCode 2.0": 28.9
+        "Reasoning Effort": "xhigh"
       },
       "notes": "机构: SpaceXAI | 评级: Xhigh | 准确分: 35.37"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "model_name": "Tencent Hy4",
       "normalized_model_name": "tencent-hy4",
       "organization": "Tencent",
       "score": 35,
       "metrics": {
         "Intelligence Index": 35,
-        "Exact Index": 34.57,
-        "Speed (t/s)": 97.5,
-        "Price ($ In/Out 1M)": "$0.834/$2.501",
-        "HLE-Diamond": 32.7,
-        "Terminal-Bench 4.0": 37.4,
-        "FrontierCode 2.0": 31.2
+        "Exact Index": 34.57
       },
       "notes": "机构: Tencent | 评级: standard | 准确分: 34.57"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "model_name": "Ling 3.2 Flash",
       "normalized_model_name": "ling-3.2-flash",
       "organization": "InclusionAI",
       "score": 33,
       "metrics": {
         "Intelligence Index": 33,
-        "Exact Index": 32.66,
-        "Speed (t/s)": 110.7,
-        "Price ($ In/Out 1M)": "$0.075/$0.22",
-        "HLE-Diamond": 18.5,
-        "FrontierCode 2.0": 17.4
+        "Exact Index": 32.66
       },
       "notes": "机构: InclusionAI | 评级: standard | 准确分: 32.66"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "model_name": "DeepSeek V4.1 Flash 1017 (max)",
       "normalized_model_name": "deepseek-v4.1-flash-1017-max",
       "organization": "DeepSeek",
@@ -397,34 +283,24 @@
       "metrics": {
         "Intelligence Index": 32,
         "Exact Index": 32.4,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 205.8,
-        "Price ($ In/Out 1M)": "$0.3/$1.2",
-        "HLE-Diamond": 25.3,
-        "Terminal-Bench 4.0": 33.8,
-        "FrontierCode 2.0": 28.2
+        "Reasoning Effort": "max"
       },
       "notes": "机构: DeepSeek | 评级: Max | 准确分: 32.4"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "model_name": "Inkling 2 Small",
       "normalized_model_name": "inkling-2-small",
       "organization": "Thinking Machines",
       "score": 31,
       "metrics": {
         "Intelligence Index": 31,
-        "Exact Index": 30.68,
-        "Speed (t/s)": 121.4,
-        "Price ($ In/Out 1M)": "$0.3/$1",
-        "HLE-Diamond": 28.7,
-        "Terminal-Bench 4.0": 13.1,
-        "FrontierCode 2.0": 25.4
+        "Exact Index": 30.68
       },
       "notes": "机构: Thinking Machines | 评级: standard | 准确分: 30.68"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "model_name": "GPT-6 Luna (max)",
       "normalized_model_name": "gpt-6-luna-max",
       "organization": "OpenAI",
@@ -432,17 +308,12 @@
       "metrics": {
         "Intelligence Index": 28,
         "Exact Index": 27.86,
-        "Reasoning Effort": "max",
-        "Speed (t/s)": 156.2,
-        "Price ($ In/Out 1M)": "$0.1/$0.5",
-        "HLE-Diamond": 22.2,
-        "Terminal-Bench 4.0": 12.6,
-        "FrontierCode 2.0": 25.2
+        "Reasoning Effort": "max"
       },
       "notes": "机构: OpenAI | 评级: Max | 准确分: 27.86"
     },
     {
-      "rank": 26,
+      "rank": 25,
       "model_name": "Mistral Large 4 (high)",
       "normalized_model_name": "mistral-large-4-high",
       "organization": "Mistral",
@@ -450,17 +321,12 @@
       "metrics": {
         "Intelligence Index": 26,
         "Exact Index": 26.12,
-        "Reasoning Effort": "high",
-        "Speed (t/s)": 108.4,
-        "Price ($ In/Out 1M)": "$0.7/$2.1",
-        "HLE-Diamond": 17.3,
-        "Terminal-Bench 4.0": 24.7,
-        "FrontierCode 2.0": 15
+        "Reasoning Effort": "high"
       },
       "notes": "机构: Mistral | 评级: High | 准确分: 26.12"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "model_name": "Qwen4 35B A3B (xhigh)",
       "normalized_model_name": "qwen4-35b-a3b-xhigh",
       "organization": "Alibaba",
@@ -468,13 +334,21 @@
       "metrics": {
         "Intelligence Index": 25,
         "Exact Index": 24.71,
-        "Reasoning Effort": "xhigh",
-        "Speed (t/s)": 201.3,
-        "Price ($ In/Out 1M)": "$0.06/$0.36",
-        "HLE-Diamond": 11.1,
-        "FrontierCode 2.0": 16.1
+        "Reasoning Effort": "xhigh"
       },
       "notes": "机构: Alibaba | 评级: Xhigh | 准确分: 24.71"
+    },
+    {
+      "rank": 27,
+      "model_name": "Solar Mini 4.5",
+      "normalized_model_name": "solar-mini-4.5",
+      "organization": "Upstage",
+      "score": 24,
+      "metrics": {
+        "Intelligence Index": 24,
+        "Exact Index": 24.45
+      },
+      "notes": "机构: Upstage | 评级: standard | 准确分: 24.45"
     },
     {
       "rank": 28,
@@ -485,12 +359,7 @@
       "metrics": {
         "Intelligence Index": 18,
         "Exact Index": 17.79,
-        "Reasoning Effort": "high",
-        "Speed (t/s)": 280.2,
-        "Price ($ In/Out 1M)": "$0/$0",
-        "HLE-Diamond": 10.2,
-        "Terminal-Bench 4.0": 1.5,
-        "FrontierCode 2.0": 11.6
+        "Reasoning Effort": "high"
       },
       "notes": "机构: Institute of Foundation Models | 评级: high | 准确分: 17.79"
     },
@@ -502,12 +371,7 @@
       "score": 18,
       "metrics": {
         "Intelligence Index": 18,
-        "Exact Index": 17.66,
-        "Speed (t/s)": 369.5,
-        "Price ($ In/Out 1M)": "$0.4/$1.2",
-        "HLE-Diamond": 12.8,
-        "Terminal-Bench 4.0": 3,
-        "FrontierCode 2.0": 5.1
+        "Exact Index": 17.66
       },
       "notes": "机构: Reflection | 评级: standard | 准确分: 17.66"
     },
@@ -520,12 +384,7 @@
       "metrics": {
         "Intelligence Index": 14,
         "Exact Index": 13.62,
-        "Reasoning Effort": "high",
-        "Speed (t/s)": 331.4,
-        "Price ($ In/Out 1M)": "$0.15/$0.5",
-        "HLE-Diamond": 8.8,
-        "Terminal-Bench 4.0": 0,
-        "FrontierCode 2.0": 6.1
+        "Reasoning Effort": "high"
       },
       "notes": "机构: NVIDIA | 评级: high | 准确分: 13.62"
     }
