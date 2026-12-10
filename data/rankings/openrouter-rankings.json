@@ -149,70 +149,70 @@
       "model_name": "DeepSeek V4.1 Flash 1017",
       "normalized_model_name": "deepseek-v4.1-flash-1017",
       "organization": "deepseek",
-      "score": 12600,
+      "score": 12500,
       "metrics": {
         "Rank": 1,
-        "Tokens Processed": "12.6T",
-        "Change": "+10%",
+        "Tokens Processed": "12.5T",
+        "Change": "+7%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #1 | 处理总量: 12.6T | 环比变化: +10%"
+      "notes": "全球开发者调用量排名 #1 | 处理总量: 12.5T | 环比变化: +7%"
     },
     {
       "rank": 2,
       "model_name": "Muse Ember 1.1 (free)",
       "normalized_model_name": "muse-ember-1.1-free",
       "organization": "meta",
-      "score": 2310,
+      "score": 2410,
       "metrics": {
         "Rank": 2,
-        "Tokens Processed": "2.31T",
-        "Change": "+138%",
+        "Tokens Processed": "2.41T",
+        "Change": "+115%",
         "Author": "meta"
       },
-      "notes": "全球开发者调用量排名 #2 | 处理总量: 2.31T | 环比变化: +138%"
+      "notes": "全球开发者调用量排名 #2 | 处理总量: 2.41T | 环比变化: +115%"
     },
     {
       "rank": 3,
       "model_name": "DeepSeek V4.1 Flash",
       "normalized_model_name": "deepseek-v4.1-flash",
       "organization": "deepseek",
-      "score": 1970,
+      "score": 1980,
       "metrics": {
         "Rank": 3,
-        "Tokens Processed": "1.97T",
-        "Change": "+5%",
+        "Tokens Processed": "1.98T",
+        "Change": "+6%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #3 | 处理总量: 1.97T | 环比变化: +5%"
+      "notes": "全球开发者调用量排名 #3 | 处理总量: 1.98T | 环比变化: +6%"
     },
     {
       "rank": 4,
-      "model_name": "GLM 5.3 Flash",
-      "normalized_model_name": "glm-5.3-flash",
-      "organization": "z-ai",
-      "score": 1960,
-      "metrics": {
-        "Rank": 4,
-        "Tokens Processed": "1.96T",
-        "Change": "-34%",
-        "Author": "z-ai"
-      },
-      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.96T | 环比变化: -34%"
-    },
-    {
-      "rank": 5,
       "model_name": "Claude Opus 5.5",
       "normalized_model_name": "claude-opus-5.5",
       "organization": "anthropic",
-      "score": 1950,
+      "score": 1970,
       "metrics": {
-        "Rank": 5,
-        "Tokens Processed": "1.95T",
-        "Change": "+7%",
+        "Rank": 4,
+        "Tokens Processed": "1.97T",
+        "Change": "+6%",
         "Author": "anthropic"
       },
-      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.95T | 环比变化: +7%"
+      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.97T | 环比变化: +6%"
+    },
+    {
+      "rank": 5,
+      "model_name": "GLM 5.3 Flash",
+      "normalized_model_name": "glm-5.3-flash",
+      "organization": "z-ai",
+      "score": 1920,
+      "metrics": {
+        "Rank": 5,
+        "Tokens Processed": "1.92T",
+        "Change": "-36%",
+        "Author": "z-ai"
+      },
+      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.92T | 环比变化: -36%"
     }
   ]
 }
