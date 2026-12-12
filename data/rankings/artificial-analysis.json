@@ -1,8 +1,8 @@
 {
   "source_id": "artificial-analysis",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-12",
   "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-  "raw_notes": "直接实时提取自 Artificial Analysis 官方 Intelligence Index v5.0.1 评测基准页 (https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index)，涵盖知识、代码、科学与通用知识 9 大项评测套件，收录 30 款模型。",
+  "raw_notes": "直接实时提取自 Artificial Analysis 官方 Intelligence Index v5.0.1 评测基准页 (https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index)，涵盖知识、代码、科学与通用知识 9 大项评测套件，收录 31 款模型。",
   "models": [
     {
       "rank": 1,
@@ -19,6 +19,19 @@
     },
     {
       "rank": 2,
+      "model_name": "GPT-6.3 Astra (max)",
+      "normalized_model_name": "gpt-6.3-astra-max",
+      "organization": "OpenAI",
+      "score": 64,
+      "metrics": {
+        "Intelligence Index": 64,
+        "Exact Index": 64.03,
+        "Reasoning Effort": "max"
+      },
+      "notes": "机构: OpenAI | 评级: Max | 准确分: 64.03"
+    },
+    {
+      "rank": 3,
       "model_name": "GPT-6.2 Astra (max)",
       "normalized_model_name": "gpt-6.2-astra-max",
       "organization": "OpenAI",
@@ -31,7 +44,7 @@
       "notes": "机构: OpenAI | 评级: Max | 准确分: 62.19"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "model_name": "Gemini 4 Neon (xhigh)",
       "normalized_model_name": "gemini-4-neon-xhigh",
       "organization": "Google",
@@ -44,7 +57,7 @@
       "notes": "机构: Google | 评级: Xhigh | 准确分: 61.55"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "model_name": "Gemini 4 Carbon (high)",
       "normalized_model_name": "gemini-4-carbon-high",
       "organization": "Google",
@@ -57,7 +70,7 @@
       "notes": "机构: Google | 评级: High | 准确分: 60.13"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "model_name": "Claude Opus 5.5 (max)",
       "normalized_model_name": "claude-opus-5.5-max",
       "organization": "Anthropic",
@@ -70,7 +83,7 @@
       "notes": "机构: Anthropic | 评级: Max, Default Fallback | 准确分: 59.12"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "model_name": "GPT-6.2 Sol (max)",
       "normalized_model_name": "gpt-6.2-sol-max",
       "organization": "OpenAI",
@@ -83,7 +96,7 @@
       "notes": "机构: OpenAI | 评级: Max | 准确分: 57.26"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "model_name": "Claude Sonnet 5.5 (max)",
       "normalized_model_name": "claude-sonnet-5.5-max",
       "organization": "Anthropic",
@@ -96,7 +109,7 @@
       "notes": "机构: Anthropic | 评级: Max, Default Fallback | 准确分: 54.73"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "model_name": "Gemini 4 Hydrogen (xhigh)",
       "normalized_model_name": "gemini-4-hydrogen-xhigh",
       "organization": "Google",
@@ -109,7 +122,7 @@
       "notes": "机构: Google | 评级: Xhigh | 准确分: 54.07"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "model_name": "GPT-6.1 Terra (max)",
       "normalized_model_name": "gpt-6.1-terra-max",
       "organization": "OpenAI",
@@ -122,7 +135,7 @@
       "notes": "机构: OpenAI | 评级: Max | 准确分: 51.39"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "model_name": "Muse Wonder Full (max)",
       "normalized_model_name": "muse-wonder-full-max",
       "organization": "Meta",
@@ -135,7 +148,7 @@
       "notes": "机构: Meta | 评级: Max | 准确分: 49.93"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "model_name": "MiniMax-M4 (max)",
       "normalized_model_name": "minimax-m4-max",
       "organization": "MiniMax",
@@ -148,7 +161,7 @@
       "notes": "机构: MiniMax | 评级: Max | 准确分: 46.7"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "model_name": "Kimi K3.1 Pro",
       "normalized_model_name": "kimi-k3.1-pro",
       "organization": "Kimi",
@@ -161,7 +174,7 @@
       "notes": "机构: Kimi | 评级: max | 准确分: 46.55"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "model_name": "Muse Wonder (max)",
       "normalized_model_name": "muse-wonder-max",
       "organization": "Meta",
@@ -174,7 +187,7 @@
       "notes": "机构: Meta | 评级: Max | 准确分: 43.73"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "model_name": "Qwen4 Max",
       "normalized_model_name": "qwen4-max",
       "organization": "Alibaba",
@@ -187,7 +200,7 @@
       "notes": "机构: Alibaba | 评级: xhigh | 准确分: 42.79"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "model_name": "GLM-5.4 (max)",
       "normalized_model_name": "glm-5.4-max",
       "organization": "Z AI",
@@ -200,7 +213,7 @@
       "notes": "机构: Z AI | 评级: Max | 准确分: 41.68"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "model_name": "Muse Ember 1.1 (max)",
       "normalized_model_name": "muse-ember-1.1-max",
       "organization": "Meta",
@@ -213,7 +226,7 @@
       "notes": "机构: Meta | 评级: Max | 准确分: 40.76"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "model_name": "Amazon Ergo",
       "normalized_model_name": "amazon-ergo",
       "organization": "Amazon",
@@ -225,7 +238,7 @@
       "notes": "机构: Amazon | 评级: standard | 准确分: 38.02"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "model_name": "Claude Haiku 5.5 (max)",
       "normalized_model_name": "claude-haiku-5.5-max",
       "organization": "Anthropic",
@@ -238,7 +251,7 @@
       "notes": "机构: Anthropic | 评级: Max | 准确分: 36.54"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "model_name": "Grok 4.7 (xhigh)",
       "normalized_model_name": "grok-4.7-xhigh",
       "organization": "SpaceXAI",
@@ -251,7 +264,7 @@
       "notes": "机构: SpaceXAI | 评级: Xhigh | 准确分: 35.37"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "model_name": "Tencent Hy4",
       "normalized_model_name": "tencent-hy4",
       "organization": "Tencent",
@@ -263,7 +276,7 @@
       "notes": "机构: Tencent | 评级: standard | 准确分: 34.57"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "model_name": "Ling 3.2 Flash",
       "normalized_model_name": "ling-3.2-flash",
       "organization": "InclusionAI",
@@ -275,7 +288,7 @@
       "notes": "机构: InclusionAI | 评级: standard | 准确分: 32.66"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "model_name": "DeepSeek V4.1 Flash 1017 (max)",
       "normalized_model_name": "deepseek-v4.1-flash-1017-max",
       "organization": "DeepSeek",
@@ -288,7 +301,7 @@
       "notes": "机构: DeepSeek | 评级: Max | 准确分: 32.4"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "model_name": "Inkling 2 Small",
       "normalized_model_name": "inkling-2-small",
       "organization": "Thinking Machines",
@@ -300,7 +313,7 @@
       "notes": "机构: Thinking Machines | 评级: standard | 准确分: 30.68"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "model_name": "GPT-6 Luna (max)",
       "normalized_model_name": "gpt-6-luna-max",
       "organization": "OpenAI",
@@ -313,7 +326,7 @@
       "notes": "机构: OpenAI | 评级: Max | 准确分: 27.86"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "model_name": "Mistral Large 4 (high)",
       "normalized_model_name": "mistral-large-4-high",
       "organization": "Mistral",
@@ -326,7 +339,7 @@
       "notes": "机构: Mistral | 评级: High | 准确分: 26.12"
     },
     {
-      "rank": 26,
+      "rank": 27,
       "model_name": "Qwen4 35B A3B (xhigh)",
       "normalized_model_name": "qwen4-35b-a3b-xhigh",
       "organization": "Alibaba",
@@ -339,7 +352,7 @@
       "notes": "机构: Alibaba | 评级: Xhigh | 准确分: 24.71"
     },
     {
-      "rank": 27,
+      "rank": 28,
       "model_name": "Solar Mini 4.5",
       "normalized_model_name": "solar-mini-4.5",
       "organization": "Upstage",
@@ -351,7 +364,7 @@
       "notes": "机构: Upstage | 评级: standard | 准确分: 24.45"
     },
     {
-      "rank": 28,
+      "rank": 29,
       "model_name": "K2 Horizon 375B A23B",
       "normalized_model_name": "k2-horizon-375b-a23b",
       "organization": "Institute of Foundation Models",
@@ -364,7 +377,7 @@
       "notes": "机构: Institute of Foundation Models | 评级: high | 准确分: 17.79"
     },
     {
-      "rank": 29,
+      "rank": 30,
       "model_name": "Beam 1.0",
       "normalized_model_name": "beam-1.0",
       "organization": "Reflection",
@@ -376,7 +389,7 @@
       "notes": "机构: Reflection | 评级: standard | 准确分: 17.66"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "model_name": "Nemotron 3.5 Super VL",
       "normalized_model_name": "nemotron-3.5-super-vl",
       "organization": "NVIDIA",
