@@ -1,6 +1,6 @@
 {
   "source_id": "artificial-analysis",
-  "snapshot_date": "2026-12-14",
+  "snapshot_date": "2026-12-15",
   "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
   "raw_notes": "直接实时提取自 Artificial Analysis 官方 Intelligence Index v5.0.1 评测基准页 (https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index)，涵盖知识、代码、科学与通用知识 9 大项评测套件，收录 31 款模型。",
   "models": [
@@ -227,6 +227,19 @@
     },
     {
       "rank": 18,
+      "model_name": "DeepSeek V4.1 Flash 1214 (max)",
+      "normalized_model_name": "deepseek-v4.1-flash-1214-max",
+      "organization": "DeepSeek",
+      "score": 41,
+      "metrics": {
+        "Intelligence Index": 41,
+        "Exact Index": 40.64,
+        "Reasoning Effort": "max"
+      },
+      "notes": "机构: DeepSeek | 评级: Max | 准确分: 40.64"
+    },
+    {
+      "rank": 19,
       "model_name": "Amazon Ergo",
       "normalized_model_name": "amazon-ergo",
       "organization": "Amazon",
@@ -238,7 +251,7 @@
       "notes": "机构: Amazon | 评级: standard | 准确分: 38.02"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "model_name": "Claude Haiku 5.5 (max)",
       "normalized_model_name": "claude-haiku-5.5-max",
       "organization": "Anthropic",
@@ -251,7 +264,7 @@
       "notes": "机构: Anthropic | 评级: Max | 准确分: 36.54"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "model_name": "Grok 4.7 (xhigh)",
       "normalized_model_name": "grok-4.7-xhigh",
       "organization": "SpaceXAI",
@@ -264,7 +277,7 @@
       "notes": "机构: SpaceXAI | 评级: Xhigh | 准确分: 35.37"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "model_name": "Tencent Hy4",
       "normalized_model_name": "tencent-hy4",
       "organization": "Tencent",
@@ -276,7 +289,7 @@
       "notes": "机构: Tencent | 评级: standard | 准确分: 34.57"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "model_name": "Ling 3.2 Flash",
       "normalized_model_name": "ling-3.2-flash",
       "organization": "InclusionAI",
@@ -286,19 +299,6 @@
         "Exact Index": 32.66
       },
       "notes": "机构: InclusionAI | 评级: standard | 准确分: 32.66"
-    },
-    {
-      "rank": 23,
-      "model_name": "DeepSeek V4.1 Flash 1017 (max)",
-      "normalized_model_name": "deepseek-v4.1-flash-1017-max",
-      "organization": "DeepSeek",
-      "score": 32,
-      "metrics": {
-        "Intelligence Index": 32,
-        "Exact Index": 32.4,
-        "Reasoning Effort": "max"
-      },
-      "notes": "机构: DeepSeek | 评级: Max | 准确分: 32.4"
     },
     {
       "rank": 24,
