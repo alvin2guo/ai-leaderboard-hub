@@ -149,42 +149,42 @@
       "model_name": "DeepSeek V4.1 Flash 1214",
       "normalized_model_name": "deepseek-v4.1-flash-1214",
       "organization": "deepseek",
-      "score": 14600,
+      "score": 18500,
       "metrics": {
         "Rank": 1,
-        "Tokens Processed": "14.6T",
-        "Change": "+138%",
+        "Tokens Processed": "18.5T",
+        "Change": "+117%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #1 | 处理总量: 14.6T | 环比变化: +138%"
+      "notes": "全球开发者调用量排名 #1 | 处理总量: 18.5T | 环比变化: +117%"
     },
     {
       "rank": 2,
       "model_name": "DeepSeek V4.1 Flash 1017",
       "normalized_model_name": "deepseek-v4.1-flash-1017",
       "organization": "deepseek",
-      "score": 7660,
+      "score": 7210,
       "metrics": {
         "Rank": 2,
-        "Tokens Processed": "7.66T",
-        "Change": "-27%",
+        "Tokens Processed": "7.21T",
+        "Change": "-25%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #2 | 处理总量: 7.66T | 环比变化: -27%"
+      "notes": "全球开发者调用量排名 #2 | 处理总量: 7.21T | 环比变化: -25%"
     },
     {
       "rank": 3,
       "model_name": "Muse Ember 1.1 (free)",
       "normalized_model_name": "muse-ember-1.1-free",
       "organization": "meta",
-      "score": 3680,
+      "score": 2460,
       "metrics": {
         "Rank": 3,
-        "Tokens Processed": "3.68T",
-        "Change": "-16%",
+        "Tokens Processed": "2.46T",
+        "Change": "-44%",
         "Author": "meta"
       },
-      "notes": "全球开发者调用量排名 #3 | 处理总量: 3.68T | 环比变化: -16%"
+      "notes": "全球开发者调用量排名 #3 | 处理总量: 2.46T | 环比变化: -44%"
     },
     {
       "rank": 4,
@@ -195,24 +195,24 @@
       "metrics": {
         "Rank": 4,
         "Tokens Processed": "1.81T",
-        "Change": "-2%",
+        "Change": "0%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.81T | 环比变化: -2%"
+      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.81T | 环比变化: 0%"
     },
     {
       "rank": 5,
-      "model_name": "Jev 1.13",
-      "normalized_model_name": "jev-1.13",
-      "organization": "typesafe",
-      "score": 1640,
+      "model_name": "GLM 5.3 Flash",
+      "normalized_model_name": "glm-5.3-flash",
+      "organization": "z-ai",
+      "score": 1480,
       "metrics": {
         "Rank": 5,
-        "Tokens Processed": "1.64T",
-        "Change": "+212%",
-        "Author": "typesafe"
+        "Tokens Processed": "1.48T",
+        "Change": "-17%",
+        "Author": "z-ai"
       },
-      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.64T | 环比变化: +212%"
+      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.48T | 环比变化: -17%"
     }
   ]
 }

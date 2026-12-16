@@ -1412,8 +1412,8 @@
         ]
       },
       {
-        "id": "2026-12-15",
-        "dateDisplay": "2026.12.15",
+        "id": "2026-12-16",
+        "dateDisplay": "2026.12.16",
         "monthKey": "2026-12",
         "label": "最新",
         "isKeyTick": false,
@@ -2007,8 +2007,8 @@
         ]
       },
       {
-        "id": "2026-12-15",
-        "dateDisplay": "2026.12.15",
+        "id": "2026-12-16",
+        "dateDisplay": "2026.12.16",
         "monthKey": "2026-12",
         "label": "最新",
         "isKeyTick": false,
@@ -2260,8 +2260,8 @@
         ]
       },
       {
-        "id": "2026-12-15",
-        "dateDisplay": "2026.12.15",
+        "id": "2026-12-16",
+        "dateDisplay": "2026.12.16",
         "monthKey": "2026-12",
         "label": "最新",
         "isKeyTick": false,
@@ -2272,8 +2272,8 @@
             "normalized_name": "deepseek-v4.1-flash-1017",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 86100,
-            "scoreDisplay": "86100"
+            "score": 84600,
+            "scoreDisplay": "84600"
           },
           {
             "rank": 2,
@@ -2281,8 +2281,8 @@
             "normalized_name": "muse-ember-1.1-free",
             "org": "meta",
             "orgType": "meta",
-            "score": 18200,
-            "scoreDisplay": "18200"
+            "score": 22600,
+            "scoreDisplay": "22600"
           },
           {
             "rank": 3,
@@ -2290,11 +2290,20 @@
             "normalized_name": "glm-5.3-flash",
             "org": "z-ai",
             "orgType": "zhipu",
-            "score": 14300,
-            "scoreDisplay": "14300"
+            "score": 13500,
+            "scoreDisplay": "13500"
           },
           {
             "rank": 4,
+            "name": "DeepSeek V4.1 Flash 1214",
+            "normalized_name": "deepseek-v4.1-flash-1214",
+            "org": "deepseek",
+            "orgType": "deepseek",
+            "score": 12400,
+            "scoreDisplay": "12400"
+          },
+          {
+            "rank": 5,
             "name": "DeepSeek V4.1 Flash",
             "normalized_name": "deepseek-v4.1-flash",
             "org": "deepseek",
@@ -2303,76 +2312,67 @@
             "scoreDisplay": "12400"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "name": "Claude Opus 5.5",
             "normalized_name": "claude-opus-5.5",
             "org": "anthropic",
             "orgType": "anthropic",
-            "score": 11200,
-            "scoreDisplay": "11200"
+            "score": 10900,
+            "scoreDisplay": "10900"
           },
           {
-            "rank": 6,
+            "rank": 7,
             "name": "GPT-6 Luna",
             "normalized_name": "gpt-6-luna",
             "org": "openai",
             "orgType": "openai",
-            "score": 8630,
-            "scoreDisplay": "8630"
+            "score": 8620,
+            "scoreDisplay": "8620"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "name": "Kimi K3.1 Pro",
             "normalized_name": "kimi-k3.1-pro",
             "org": "moonshotai",
             "orgType": "kimi",
-            "score": 8310,
-            "scoreDisplay": "8310"
+            "score": 7530,
+            "scoreDisplay": "7530"
           },
           {
-            "rank": 8,
+            "rank": 9,
             "name": "Hy4 flash",
             "normalized_name": "hy4-flash",
             "org": "tencent",
             "orgType": "tencent",
-            "score": 7100,
-            "scoreDisplay": "7100"
+            "score": 6890,
+            "scoreDisplay": "6890"
           },
           {
-            "rank": 9,
+            "rank": 10,
             "name": "MiniMax M3.1 Flash",
             "normalized_name": "minimax-m3.1-flash",
             "org": "minimax",
             "orgType": "other",
-            "score": 4140,
-            "scoreDisplay": "4140"
-          },
-          {
-            "rank": 10,
-            "name": "Amazon Ergo",
-            "normalized_name": "amazon-ergo",
-            "org": "amazon",
-            "orgType": "other",
-            "score": 3660,
-            "scoreDisplay": "3660"
+            "score": 4010,
+            "scoreDisplay": "4010"
           },
           {
             "rank": 1,
-            "name": "DeepSeek V4.1 Flash 1017",
-            "normalized_name": "deepseek-v4.1-flash-1017",
-            "org": "deepseek",
-            "orgType": "deepseek",
-            "score": 9650,
-            "scoreDisplay": "9650"
-          },
-          {
-            "rank": 2,
             "name": "DeepSeek V4.1 Flash 1214",
             "normalized_name": "deepseek-v4.1-flash-1214",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 8520,
-            "scoreDisplay": "8520"
+            "score": 18500,
+            "scoreDisplay": "18500"
+          },
+          {
+            "rank": 2,
+            "name": "DeepSeek V4.1 Flash 1017",
+            "normalized_name": "deepseek-v4.1-flash-1017",
+            "org": "deepseek",
+            "orgType": "deepseek",
+            "score": 7210,
+            "scoreDisplay": "7210"
           },
           {
             "rank": 3,
@@ -2380,8 +2380,8 @@
             "normalized_name": "muse-ember-1.1-free",
             "org": "meta",
             "orgType": "meta",
-            "score": 4410,
-            "scoreDisplay": "4410"
+            "score": 2460,
+            "scoreDisplay": "2460"
           },
           {
             "rank": 4,
@@ -2389,8 +2389,8 @@
             "normalized_name": "deepseek-v4.1-flash",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 1820,
-            "scoreDisplay": "1820"
+            "score": 1810,
+            "scoreDisplay": "1810"
           },
           {
             "rank": 5,
@@ -2398,8 +2398,8 @@
             "normalized_name": "glm-5.3-flash",
             "org": "z-ai",
             "orgType": "zhipu",
-            "score": 1800,
-            "scoreDisplay": "1800"
+            "score": 1480,
+            "scoreDisplay": "1480"
           }
         ]
       }
