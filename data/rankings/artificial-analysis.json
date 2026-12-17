@@ -1,6 +1,6 @@
 {
   "source_id": "artificial-analysis",
-  "snapshot_date": "2026-12-16",
+  "snapshot_date": "2026-12-17",
   "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
   "raw_notes": "直接实时提取自 Artificial Analysis 官方 Intelligence Index v5.0.1 评测基准页 (https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index)，涵盖知识、代码、科学与通用知识 9 大项评测套件，收录 31 款模型。",
   "models": [
@@ -203,14 +203,14 @@
       "rank": 16,
       "model_name": "GLM-5.4 (max)",
       "normalized_model_name": "glm-5.4-max",
-      "organization": "Z AI",
+      "organization": "Z.ai",
       "score": 42,
       "metrics": {
         "Intelligence Index": 42,
         "Exact Index": 41.68,
         "Reasoning Effort": "max"
       },
-      "notes": "机构: Z AI | 评级: Max | 准确分: 41.68"
+      "notes": "机构: Z.ai | 评级: Max | 准确分: 41.68"
     },
     {
       "rank": 17,
