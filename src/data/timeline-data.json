@@ -1412,8 +1412,8 @@
         ]
       },
       {
-        "id": "2026-12-16",
-        "dateDisplay": "2026.12.16",
+        "id": "2026-12-17",
+        "dateDisplay": "2026.12.17",
         "monthKey": "2026-12",
         "label": "最新",
         "isKeyTick": false,
@@ -1557,7 +1557,7 @@
             "rank": 16,
             "name": "GLM-5.4 (max)",
             "normalized_name": "glm-5.4-max",
-            "org": "Z AI",
+            "org": "Z.ai",
             "orgType": "zhipu",
             "score": 42,
             "scoreDisplay": "42"
@@ -2007,8 +2007,8 @@
         ]
       },
       {
-        "id": "2026-12-16",
-        "dateDisplay": "2026.12.16",
+        "id": "2026-12-17",
+        "dateDisplay": "2026.12.17",
         "monthKey": "2026-12",
         "label": "最新",
         "isKeyTick": false,
@@ -2260,8 +2260,8 @@
         ]
       },
       {
-        "id": "2026-12-16",
-        "dateDisplay": "2026.12.16",
+        "id": "2026-12-17",
+        "dateDisplay": "2026.12.17",
         "monthKey": "2026-12",
         "label": "最新",
         "isKeyTick": false,
@@ -2272,44 +2272,44 @@
             "normalized_name": "deepseek-v4.1-flash-1017",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 84600,
-            "scoreDisplay": "84600"
+            "score": 79500,
+            "scoreDisplay": "79500"
           },
           {
             "rank": 2,
-            "name": "Muse Ember 1.1 (free)",
-            "normalized_name": "muse-ember-1.1-free",
-            "org": "meta",
-            "orgType": "meta",
-            "score": 22600,
-            "scoreDisplay": "22600"
-          },
-          {
-            "rank": 3,
-            "name": "GLM 5.3 Flash",
-            "normalized_name": "glm-5.3-flash",
-            "org": "z-ai",
-            "orgType": "zhipu",
-            "score": 13500,
-            "scoreDisplay": "13500"
-          },
-          {
-            "rank": 4,
             "name": "DeepSeek V4.1 Flash 1214",
             "normalized_name": "deepseek-v4.1-flash-1214",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 12400,
-            "scoreDisplay": "12400"
+            "score": 34900,
+            "scoreDisplay": "34900"
           },
           {
-            "rank": 5,
+            "rank": 3,
+            "name": "Muse Ember 1.1 (free)",
+            "normalized_name": "muse-ember-1.1-free",
+            "org": "meta",
+            "orgType": "meta",
+            "score": 22400,
+            "scoreDisplay": "22400"
+          },
+          {
+            "rank": 4,
             "name": "DeepSeek V4.1 Flash",
             "normalized_name": "deepseek-v4.1-flash",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 12400,
-            "scoreDisplay": "12400"
+            "score": 12300,
+            "scoreDisplay": "12300"
+          },
+          {
+            "rank": 5,
+            "name": "GLM 5.3 Flash",
+            "normalized_name": "glm-5.3-flash",
+            "org": "z-ai",
+            "orgType": "zhipu",
+            "score": 12200,
+            "scoreDisplay": "12200"
           },
           {
             "rank": 6,
@@ -2317,8 +2317,8 @@
             "normalized_name": "claude-opus-5.5",
             "org": "anthropic",
             "orgType": "anthropic",
-            "score": 10900,
-            "scoreDisplay": "10900"
+            "score": 10300,
+            "scoreDisplay": "10300"
           },
           {
             "rank": 7,
@@ -2326,8 +2326,8 @@
             "normalized_name": "gpt-6-luna",
             "org": "openai",
             "orgType": "openai",
-            "score": 8620,
-            "scoreDisplay": "8620"
+            "score": 8760,
+            "scoreDisplay": "8760"
           },
           {
             "rank": 8,
@@ -2335,8 +2335,8 @@
             "normalized_name": "kimi-k3.1-pro",
             "org": "moonshotai",
             "orgType": "kimi",
-            "score": 7530,
-            "scoreDisplay": "7530"
+            "score": 6630,
+            "scoreDisplay": "6630"
           },
           {
             "rank": 9,
@@ -2344,17 +2344,17 @@
             "normalized_name": "hy4-flash",
             "org": "tencent",
             "orgType": "tencent",
-            "score": 6890,
-            "scoreDisplay": "6890"
+            "score": 6570,
+            "scoreDisplay": "6570"
           },
           {
             "rank": 10,
-            "name": "MiniMax M3.1 Flash",
-            "normalized_name": "minimax-m3.1-flash",
-            "org": "minimax",
+            "name": "Jev 1.13",
+            "normalized_name": "jev-1.13",
+            "org": "typesafe",
             "orgType": "other",
-            "score": 4010,
-            "scoreDisplay": "4010"
+            "score": 4350,
+            "scoreDisplay": "4350"
           },
           {
             "rank": 1,
@@ -2362,8 +2362,8 @@
             "normalized_name": "deepseek-v4.1-flash-1214",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 18500,
-            "scoreDisplay": "18500"
+            "score": 29100,
+            "scoreDisplay": "29100"
           },
           {
             "rank": 2,
@@ -2371,35 +2371,35 @@
             "normalized_name": "deepseek-v4.1-flash-1017",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 7210,
-            "scoreDisplay": "7210"
+            "score": 7620,
+            "scoreDisplay": "7620"
           },
           {
             "rank": 3,
-            "name": "Muse Ember 1.1 (free)",
-            "normalized_name": "muse-ember-1.1-free",
-            "org": "meta",
-            "orgType": "meta",
-            "score": 2460,
-            "scoreDisplay": "2460"
-          },
-          {
-            "rank": 4,
             "name": "DeepSeek V4.1 Flash",
             "normalized_name": "deepseek-v4.1-flash",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 1810,
-            "scoreDisplay": "1810"
+            "score": 1730,
+            "scoreDisplay": "1730"
           },
           {
-            "rank": 5,
+            "rank": 4,
             "name": "GLM 5.3 Flash",
             "normalized_name": "glm-5.3-flash",
             "org": "z-ai",
             "orgType": "zhipu",
-            "score": 1480,
-            "scoreDisplay": "1480"
+            "score": 1430,
+            "scoreDisplay": "1430"
+          },
+          {
+            "rank": 5,
+            "name": "Claude Opus 5.5",
+            "normalized_name": "claude-opus-5.5",
+            "org": "anthropic",
+            "orgType": "anthropic",
+            "score": 1380,
+            "scoreDisplay": "1380"
           }
         ]
       }
