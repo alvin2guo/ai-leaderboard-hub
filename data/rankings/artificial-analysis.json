@@ -1,6 +1,6 @@
 {
   "source_id": "artificial-analysis",
-  "snapshot_date": "2026-12-17",
+  "snapshot_date": "2026-12-18",
   "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
   "raw_notes": "直接实时提取自 Artificial Analysis 官方 Intelligence Index v5.0.1 评测基准页 (https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index)，涵盖知识、代码、科学与通用知识 9 大项评测套件，收录 31 款模型。",
   "models": [
@@ -240,6 +240,19 @@
     },
     {
       "rank": 19,
+      "model_name": "Mistral 5 Flash (max)",
+      "normalized_model_name": "mistral-5-flash-max",
+      "organization": "Mistral",
+      "score": 40,
+      "metrics": {
+        "Intelligence Index": 40,
+        "Exact Index": 40.38,
+        "Reasoning Effort": "max"
+      },
+      "notes": "机构: Mistral | 评级: Max | 准确分: 40.38"
+    },
+    {
+      "rank": 20,
       "model_name": "Amazon Ergo",
       "normalized_model_name": "amazon-ergo",
       "organization": "Amazon",
@@ -251,7 +264,7 @@
       "notes": "机构: Amazon | 评级: standard | 准确分: 38.02"
     },
     {
-      "rank": 20,
+      "rank": 21,
       "model_name": "Claude Haiku 5.5 (max)",
       "normalized_model_name": "claude-haiku-5.5-max",
       "organization": "Anthropic",
@@ -264,7 +277,7 @@
       "notes": "机构: Anthropic | 评级: Max | 准确分: 36.54"
     },
     {
-      "rank": 21,
+      "rank": 22,
       "model_name": "Grok 4.7 (xhigh)",
       "normalized_model_name": "grok-4.7-xhigh",
       "organization": "SpaceXAI",
@@ -277,7 +290,7 @@
       "notes": "机构: SpaceXAI | 评级: Xhigh | 准确分: 35.37"
     },
     {
-      "rank": 22,
+      "rank": 23,
       "model_name": "Tencent Hy4",
       "normalized_model_name": "tencent-hy4",
       "organization": "Tencent",
@@ -289,7 +302,7 @@
       "notes": "机构: Tencent | 评级: standard | 准确分: 34.57"
     },
     {
-      "rank": 23,
+      "rank": 24,
       "model_name": "Ling 3.2 Flash",
       "normalized_model_name": "ling-3.2-flash",
       "organization": "InclusionAI",
@@ -301,7 +314,7 @@
       "notes": "机构: InclusionAI | 评级: standard | 准确分: 32.66"
     },
     {
-      "rank": 24,
+      "rank": 25,
       "model_name": "Inkling 2 Small",
       "normalized_model_name": "inkling-2-small",
       "organization": "Thinking Machines",
@@ -313,7 +326,7 @@
       "notes": "机构: Thinking Machines | 评级: standard | 准确分: 30.68"
     },
     {
-      "rank": 25,
+      "rank": 26,
       "model_name": "GPT-6 Luna (max)",
       "normalized_model_name": "gpt-6-luna-max",
       "organization": "OpenAI",
@@ -324,19 +337,6 @@
         "Reasoning Effort": "max"
       },
       "notes": "机构: OpenAI | 评级: Max | 准确分: 27.86"
-    },
-    {
-      "rank": 26,
-      "model_name": "Mistral Large 4 (high)",
-      "normalized_model_name": "mistral-large-4-high",
-      "organization": "Mistral",
-      "score": 26,
-      "metrics": {
-        "Intelligence Index": 26,
-        "Exact Index": 26.12,
-        "Reasoning Effort": "high"
-      },
-      "notes": "机构: Mistral | 评级: High | 准确分: 26.12"
     },
     {
       "rank": 27,
