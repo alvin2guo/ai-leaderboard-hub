@@ -1,11 +1,24 @@
 {
   "source_id": "artificial-analysis",
-  "snapshot_date": "2026-12-21",
+  "snapshot_date": "2026-12-22",
   "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
   "raw_notes": "直接实时提取自 Artificial Analysis 官方 Intelligence Index v5.0.1 评测基准页 (https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index)，涵盖知识、代码、科学与通用知识 9 大项评测套件，收录 29 款模型。",
   "models": [
     {
       "rank": 1,
+      "model_name": "Claude Opus 5.6 (max)",
+      "normalized_model_name": "claude-opus-5.6-max",
+      "organization": "Anthropic",
+      "score": 65,
+      "metrics": {
+        "Intelligence Index": 65,
+        "Exact Index": 64.82,
+        "Reasoning Effort": "max"
+      },
+      "notes": "机构: Anthropic | 评级: Max, Default Fallback | 准确分: 64.82"
+    },
+    {
+      "rank": 2,
       "model_name": "Claude Fable 5.2 (max)",
       "normalized_model_name": "claude-fable-5.2-max",
       "organization": "Anthropic",
@@ -18,7 +31,7 @@
       "notes": "机构: Anthropic | 评级: Max, Default Fallback | 准确分: 61.62"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "model_name": "GPT-6.3 Astra (max)",
       "normalized_model_name": "gpt-6.3-astra-max",
       "organization": "OpenAI",
@@ -31,7 +44,20 @@
       "notes": "机构: OpenAI | 评级: Max | 准确分: 61.46"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "model_name": "Claude Sonnet 5.6 (max)",
+      "normalized_model_name": "claude-sonnet-5.6-max",
+      "organization": "Anthropic",
+      "score": 59,
+      "metrics": {
+        "Intelligence Index": 59,
+        "Exact Index": 59.14,
+        "Reasoning Effort": "max"
+      },
+      "notes": "机构: Anthropic | 评级: Max, Default Fallback | 准确分: 59.14"
+    },
+    {
+      "rank": 5,
       "model_name": "Gemini 4 Neon (xhigh)",
       "normalized_model_name": "gemini-4-neon-xhigh",
       "organization": "Google",
@@ -44,20 +70,7 @@
       "notes": "机构: Google | 评级: Xhigh | 准确分: 59.1"
     },
     {
-      "rank": 4,
-      "model_name": "Claude Opus 5.5 (max)",
-      "normalized_model_name": "claude-opus-5.5-max",
-      "organization": "Anthropic",
-      "score": 55,
-      "metrics": {
-        "Intelligence Index": 55,
-        "Exact Index": 55.13,
-        "Reasoning Effort": "max"
-      },
-      "notes": "机构: Anthropic | 评级: Max, Default Fallback | 准确分: 55.13"
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "model_name": "Gemini 4 Carbon (high)",
       "normalized_model_name": "gemini-4-carbon-high",
       "organization": "Google",
@@ -70,7 +83,7 @@
       "notes": "机构: Google | 评级: High | 准确分: 55.12"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "model_name": "Gemini Helium (xhigh)",
       "normalized_model_name": "gemini-helium-xhigh",
       "organization": "Google",
@@ -83,7 +96,7 @@
       "notes": "机构: Google | 评级: Xhigh | 准确分: 54.76"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "model_name": "GPT-6.2 Sol (max)",
       "normalized_model_name": "gpt-6.2-sol-max",
       "organization": "OpenAI",
@@ -94,19 +107,6 @@
         "Reasoning Effort": "max"
       },
       "notes": "机构: OpenAI | 评级: Max | 准确分: 53.81"
-    },
-    {
-      "rank": 8,
-      "model_name": "Claude Sonnet 5.5 (max)",
-      "normalized_model_name": "claude-sonnet-5.5-max",
-      "organization": "Anthropic",
-      "score": 52,
-      "metrics": {
-        "Intelligence Index": 52,
-        "Exact Index": 51.96,
-        "Reasoning Effort": "max"
-      },
-      "notes": "机构: Anthropic | 评级: Max, Default Fallback | 准确分: 51.96"
     },
     {
       "rank": 9,
@@ -136,8 +136,8 @@
     },
     {
       "rank": 11,
-      "model_name": "Kimi K3.1 Pro",
-      "normalized_model_name": "kimi-k3.1-pro",
+      "model_name": "Kimi K3.1 Pro (max)",
+      "normalized_model_name": "kimi-k3.1-pro-max",
       "organization": "Kimi",
       "score": 43,
       "metrics": {
@@ -145,7 +145,7 @@
         "Exact Index": 43.06,
         "Reasoning Effort": "max"
       },
-      "notes": "机构: Kimi | 评级: max | 准确分: 43.06"
+      "notes": "机构: Kimi | 评级: Max | 准确分: 43.06"
     },
     {
       "rank": 12,
@@ -284,9 +284,10 @@
       "score": 32,
       "metrics": {
         "Intelligence Index": 32,
-        "Exact Index": 32.22
+        "Exact Index": 32.22,
+        "Reasoning Effort": "high"
       },
-      "notes": "机构: Tencent | 评级: standard | 准确分: 32.22"
+      "notes": "机构: Tencent | 评级: high | 准确分: 32.22"
     },
     {
       "rank": 23,
@@ -309,9 +310,10 @@
       "score": 28,
       "metrics": {
         "Intelligence Index": 28,
-        "Exact Index": 27.76
+        "Exact Index": 27.76,
+        "Reasoning Effort": "xhigh"
       },
-      "notes": "机构: Thinking Machines | 评级: standard | 准确分: 27.76"
+      "notes": "机构: Thinking Machines | 评级: xhigh | 准确分: 27.76"
     },
     {
       "rank": 25,
@@ -347,9 +349,10 @@
       "score": 23,
       "metrics": {
         "Intelligence Index": 23,
-        "Exact Index": 22.71
+        "Exact Index": 22.71,
+        "Reasoning Effort": "max"
       },
-      "notes": "机构: Upstage | 评级: standard | 准确分: 22.71"
+      "notes": "机构: Upstage | 评级: max | 准确分: 22.71"
     },
     {
       "rank": 28,
