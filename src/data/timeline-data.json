@@ -2344,8 +2344,8 @@
             "normalized_name": "deepseek-v4.1-flash-1214",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 16700,
-            "scoreDisplay": "16700"
+            "score": 18000,
+            "scoreDisplay": "18000"
           },
           {
             "rank": 2,
@@ -2353,8 +2353,8 @@
             "normalized_name": "hy4.1-flash",
             "org": "tencent",
             "orgType": "tencent",
-            "score": 3790,
-            "scoreDisplay": "3790"
+            "score": 4100,
+            "scoreDisplay": "4100"
           },
           {
             "rank": 3,
@@ -2362,8 +2362,8 @@
             "normalized_name": "deepseek-v4.1-flash-1017",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 3320,
-            "scoreDisplay": "3320"
+            "score": 2890,
+            "scoreDisplay": "2890"
           },
           {
             "rank": 4,
@@ -2371,17 +2371,17 @@
             "normalized_name": "deepseek-v4.1-flash",
             "org": "deepseek",
             "orgType": "deepseek",
-            "score": 1350,
-            "scoreDisplay": "1350"
+            "score": 1260,
+            "scoreDisplay": "1260"
           },
           {
             "rank": 5,
-            "name": "Muse Ember 1.1",
-            "normalized_name": "muse-ember-1.1",
-            "org": "meta",
-            "orgType": "meta",
-            "score": 877,
-            "scoreDisplay": "877"
+            "name": "GPT-6 Luna",
+            "normalized_name": "gpt-6-luna",
+            "org": "openai",
+            "orgType": "openai",
+            "score": 923,
+            "scoreDisplay": "923"
           }
         ]
       }
