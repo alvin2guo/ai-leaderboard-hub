@@ -149,14 +149,14 @@
       "model_name": "DeepSeek V4.1 Flash 1214",
       "normalized_model_name": "deepseek-v4.1-flash-1214",
       "organization": "deepseek",
-      "score": 16800,
+      "score": 16700,
       "metrics": {
         "Rank": 1,
-        "Tokens Processed": "16.8T",
-        "Change": "+4%",
+        "Tokens Processed": "16.7T",
+        "Change": "+3%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #1 | 处理总量: 16.8T | 环比变化: +4%"
+      "notes": "全球开发者调用量排名 #1 | 处理总量: 16.7T | 环比变化: +3%"
     },
     {
       "rank": 2,
@@ -167,24 +167,24 @@
       "metrics": {
         "Rank": 2,
         "Tokens Processed": "3.79T",
-        "Change": "+37%",
+        "Change": "+33%",
         "Author": "tencent"
       },
-      "notes": "全球开发者调用量排名 #2 | 处理总量: 3.79T | 环比变化: +37%"
+      "notes": "全球开发者调用量排名 #2 | 处理总量: 3.79T | 环比变化: +33%"
     },
     {
       "rank": 3,
       "model_name": "DeepSeek V4.1 Flash 1017",
       "normalized_model_name": "deepseek-v4.1-flash-1017",
       "organization": "deepseek",
-      "score": 3350,
+      "score": 3320,
       "metrics": {
         "Rank": 3,
-        "Tokens Processed": "3.35T",
-        "Change": "-17%",
+        "Tokens Processed": "3.32T",
+        "Change": "-16%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #3 | 处理总量: 3.35T | 环比变化: -17%"
+      "notes": "全球开发者调用量排名 #3 | 处理总量: 3.32T | 环比变化: -16%"
     },
     {
       "rank": 4,
@@ -195,24 +195,24 @@
       "metrics": {
         "Rank": 4,
         "Tokens Processed": "1.35T",
-        "Change": "-15%",
+        "Change": "-14%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.35T | 环比变化: -15%"
+      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.35T | 环比变化: -14%"
     },
     {
       "rank": 5,
       "model_name": "Muse Ember 1.1",
       "normalized_model_name": "muse-ember-1.1",
       "organization": "meta",
-      "score": 874,
+      "score": 877,
       "metrics": {
         "Rank": 5,
-        "Tokens Processed": "874B",
-        "Change": "-7%",
+        "Tokens Processed": "877B",
+        "Change": "-6%",
         "Author": "meta"
       },
-      "notes": "全球开发者调用量排名 #5 | 处理总量: 874B | 环比变化: -7%"
+      "notes": "全球开发者调用量排名 #5 | 处理总量: 877B | 环比变化: -6%"
     }
   ]
 }
