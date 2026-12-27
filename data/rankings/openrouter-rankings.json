@@ -149,70 +149,70 @@
       "model_name": "DeepSeek V4.1 Flash 1214",
       "normalized_model_name": "deepseek-v4.1-flash-1214",
       "organization": "deepseek",
-      "score": 16900,
+      "score": 17400,
       "metrics": {
         "Rank": 1,
-        "Tokens Processed": "16.9T",
-        "Change": "+1%",
+        "Tokens Processed": "17.4T",
+        "Change": "-3%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #1 | 处理总量: 16.9T | 环比变化: +1%"
+      "notes": "全球开发者调用量排名 #1 | 处理总量: 17.4T | 环比变化: -3%"
     },
     {
       "rank": 2,
       "model_name": "Hy4.1 flash",
       "normalized_model_name": "hy4.1-flash",
       "organization": "tencent",
-      "score": 4070,
+      "score": 4160,
       "metrics": {
         "Rank": 2,
-        "Tokens Processed": "4.07T",
-        "Change": "+7%",
+        "Tokens Processed": "4.16T",
+        "Change": "+2%",
         "Author": "tencent"
       },
-      "notes": "全球开发者调用量排名 #2 | 处理总量: 4.07T | 环比变化: +7%"
+      "notes": "全球开发者调用量排名 #2 | 处理总量: 4.16T | 环比变化: +2%"
     },
     {
       "rank": 3,
       "model_name": "DeepSeek V4.1 Flash 1017",
       "normalized_model_name": "deepseek-v4.1-flash-1017",
       "organization": "deepseek",
-      "score": 3020,
+      "score": 3310,
       "metrics": {
         "Rank": 3,
-        "Tokens Processed": "3.02T",
-        "Change": "-10%",
+        "Tokens Processed": "3.31T",
+        "Change": "+14%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #3 | 处理总量: 3.02T | 环比变化: -10%"
+      "notes": "全球开发者调用量排名 #3 | 处理总量: 3.31T | 环比变化: +14%"
     },
     {
       "rank": 4,
-      "model_name": "DeepSeek V4.1 Flash",
-      "normalized_model_name": "deepseek-v4.1-flash",
-      "organization": "deepseek",
-      "score": 1080,
-      "metrics": {
-        "Rank": 4,
-        "Tokens Processed": "1.08T",
-        "Change": "-20%",
-        "Author": "deepseek"
-      },
-      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.08T | 环比变化: -20%"
-    },
-    {
-      "rank": 5,
       "model_name": "GPT-6 Luna",
       "normalized_model_name": "gpt-6-luna",
       "organization": "openai",
-      "score": 1060,
+      "score": 1150,
       "metrics": {
-        "Rank": 5,
-        "Tokens Processed": "1.06T",
-        "Change": "+23%",
+        "Rank": 4,
+        "Tokens Processed": "1.15T",
+        "Change": "+25%",
         "Author": "openai"
       },
-      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.06T | 环比变化: +23%"
+      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.15T | 环比变化: +25%"
+    },
+    {
+      "rank": 5,
+      "model_name": "DeepSeek V4.1 Flash",
+      "normalized_model_name": "deepseek-v4.1-flash",
+      "organization": "deepseek",
+      "score": 1070,
+      "metrics": {
+        "Rank": 5,
+        "Tokens Processed": "1.07T",
+        "Change": "-15%",
+        "Author": "deepseek"
+      },
+      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.07T | 环比变化: -15%"
     }
   ]
 }
