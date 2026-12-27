@@ -1,6 +1,6 @@
 {
   "source_id": "openrouter-rankings",
-  "snapshot_date": "2026-12-26",
+  "snapshot_date": "2026-12-27",
   "source_url": "https://openrouter.ai/rankings",
   "raw_notes": "通过 Playwright 无头浏览器模拟访问 OpenRouter 官方排行榜 (https://openrouter.ai/rankings) 抓取真实 Token 消耗与开发者调用热度排名。",
   "models": [
@@ -9,210 +9,210 @@
       "model_name": "DeepSeek V4.1 Flash 1214",
       "normalized_model_name": "deepseek-v4.1-flash-1214",
       "organization": "deepseek",
-      "score": 107000,
+      "score": 110000,
       "metrics": {
         "Rank": 1,
-        "Tokens Processed": "107T tokens",
-        "Change": "+25%",
+        "Tokens Processed": "110T tokens",
+        "Change": "+12%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #1 | 处理总量: 107T tokens | 环比变化: +25%"
+      "notes": "全球开发者调用量排名 #1 | 处理总量: 110T tokens | 环比变化: +12%"
     },
     {
       "rank": 2,
       "model_name": "DeepSeek V4.1 Flash 1017",
       "normalized_model_name": "deepseek-v4.1-flash-1017",
       "organization": "deepseek",
-      "score": 31400,
+      "score": 29600,
       "metrics": {
         "Rank": 2,
-        "Tokens Processed": "31.4T tokens",
-        "Change": "-53%",
+        "Tokens Processed": "29.6T tokens",
+        "Change": "-49%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #2 | 处理总量: 31.4T tokens | 环比变化: -53%"
+      "notes": "全球开发者调用量排名 #2 | 处理总量: 29.6T tokens | 环比变化: -49%"
     },
     {
       "rank": 3,
       "model_name": "DeepSeek V4.1 Flash",
       "normalized_model_name": "deepseek-v4.1-flash",
       "organization": "deepseek",
-      "score": 11000,
+      "score": 10700,
       "metrics": {
         "Rank": 3,
-        "Tokens Processed": "11T tokens",
-        "Change": "-6%",
+        "Tokens Processed": "10.7T tokens",
+        "Change": "-8%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #3 | 处理总量: 11T tokens | 环比变化: -6%"
+      "notes": "全球开发者调用量排名 #3 | 处理总量: 10.7T tokens | 环比变化: -8%"
     },
     {
       "rank": 4,
-      "model_name": "GPT-6 Luna",
-      "normalized_model_name": "gpt-6-luna",
-      "organization": "openai",
-      "score": 7280,
-      "metrics": {
-        "Rank": 4,
-        "Tokens Processed": "7.28T tokens",
-        "Change": "-16%",
-        "Author": "openai"
-      },
-      "notes": "全球开发者调用量排名 #4 | 处理总量: 7.28T tokens | 环比变化: -16%"
-    },
-    {
-      "rank": 5,
-      "model_name": "GLM 5.3 Flash",
-      "normalized_model_name": "glm-5.3-flash",
-      "organization": "z-ai",
-      "score": 6600,
-      "metrics": {
-        "Rank": 5,
-        "Tokens Processed": "6.6T tokens",
-        "Change": "-38%",
-        "Author": "z-ai"
-      },
-      "notes": "全球开发者调用量排名 #5 | 处理总量: 6.6T tokens | 环比变化: -38%"
-    },
-    {
-      "rank": 6,
-      "model_name": "Muse Ember 1.1",
-      "normalized_model_name": "muse-ember-1.1",
-      "organization": "meta",
-      "score": 6360,
-      "metrics": {
-        "Rank": 6,
-        "Tokens Processed": "6.36T tokens",
-        "Change": "+215%",
-        "Author": "meta"
-      },
-      "notes": "全球开发者调用量排名 #6 | 处理总量: 6.36T tokens | 环比变化: +215%"
-    },
-    {
-      "rank": 7,
-      "model_name": "Claude Opus 5.5",
-      "normalized_model_name": "claude-opus-5.5",
-      "organization": "anthropic",
-      "score": 5850,
-      "metrics": {
-        "Rank": 7,
-        "Tokens Processed": "5.85T tokens",
-        "Change": "-38%",
-        "Author": "anthropic"
-      },
-      "notes": "全球开发者调用量排名 #7 | 处理总量: 5.85T tokens | 环比变化: -38%"
-    },
-    {
-      "rank": 8,
       "model_name": "Hy4.1 flash *",
       "normalized_model_name": "hy4.1-flash",
       "organization": "tencent",
-      "score": 5500,
+      "score": 9640,
       "metrics": {
-        "Rank": 8,
-        "Tokens Processed": "5.5T tokens",
+        "Rank": 4,
+        "Tokens Processed": "9.64T tokens",
         "Change": "new",
         "Author": "tencent"
       },
-      "notes": "全球开发者调用量排名 #8 | 处理总量: 5.5T tokens | 环比变化: new"
+      "notes": "全球开发者调用量排名 #4 | 处理总量: 9.64T tokens | 环比变化: new"
+    },
+    {
+      "rank": 5,
+      "model_name": "GPT-6 Luna",
+      "normalized_model_name": "gpt-6-luna",
+      "organization": "openai",
+      "score": 7390,
+      "metrics": {
+        "Rank": 5,
+        "Tokens Processed": "7.39T tokens",
+        "Change": "-14%",
+        "Author": "openai"
+      },
+      "notes": "全球开发者调用量排名 #5 | 处理总量: 7.39T tokens | 环比变化: -14%"
+    },
+    {
+      "rank": 6,
+      "model_name": "GLM 5.3 Flash",
+      "normalized_model_name": "glm-5.3-flash",
+      "organization": "z-ai",
+      "score": 6540,
+      "metrics": {
+        "Rank": 6,
+        "Tokens Processed": "6.54T tokens",
+        "Change": "-35%",
+        "Author": "z-ai"
+      },
+      "notes": "全球开发者调用量排名 #6 | 处理总量: 6.54T tokens | 环比变化: -35%"
+    },
+    {
+      "rank": 7,
+      "model_name": "Muse Ember 1.1",
+      "normalized_model_name": "muse-ember-1.1",
+      "organization": "meta",
+      "score": 6480,
+      "metrics": {
+        "Rank": 7,
+        "Tokens Processed": "6.48T tokens",
+        "Change": "+128%",
+        "Author": "meta"
+      },
+      "notes": "全球开发者调用量排名 #7 | 处理总量: 6.48T tokens | 环比变化: +128%"
+    },
+    {
+      "rank": 8,
+      "model_name": "Claude Opus 5.5",
+      "normalized_model_name": "claude-opus-5.5",
+      "organization": "anthropic",
+      "score": 5220,
+      "metrics": {
+        "Rank": 8,
+        "Tokens Processed": "5.22T tokens",
+        "Change": "-43%",
+        "Author": "anthropic"
+      },
+      "notes": "全球开发者调用量排名 #8 | 处理总量: 5.22T tokens | 环比变化: -43%"
     },
     {
       "rank": 9,
       "model_name": "Kimi K3.1 Pro",
       "normalized_model_name": "kimi-k3.1-pro",
       "organization": "moonshotai",
-      "score": 5090,
+      "score": 5160,
       "metrics": {
         "Rank": 9,
-        "Tokens Processed": "5.09T tokens",
-        "Change": "-7%",
+        "Tokens Processed": "5.16T tokens",
+        "Change": "+12%",
         "Author": "moonshotai"
       },
-      "notes": "全球开发者调用量排名 #9 | 处理总量: 5.09T tokens | 环比变化: -7%"
+      "notes": "全球开发者调用量排名 #9 | 处理总量: 5.16T tokens | 环比变化: +12%"
     },
     {
       "rank": 10,
       "model_name": "Hy4 flash",
       "normalized_model_name": "hy4-flash",
       "organization": "tencent",
-      "score": 4890,
+      "score": 4170,
       "metrics": {
         "Rank": 10,
-        "Tokens Processed": "4.89T tokens",
-        "Change": "-23%",
+        "Tokens Processed": "4.17T tokens",
+        "Change": "-35%",
         "Author": "tencent"
       },
-      "notes": "全球开发者调用量排名 #10 | 处理总量: 4.89T tokens | 环比变化: -23%"
+      "notes": "全球开发者调用量排名 #10 | 处理总量: 4.17T tokens | 环比变化: -35%"
     },
     {
       "rank": 1,
       "model_name": "DeepSeek V4.1 Flash 1214",
       "normalized_model_name": "deepseek-v4.1-flash-1214",
       "organization": "deepseek",
-      "score": 18000,
+      "score": 16900,
       "metrics": {
         "Rank": 1,
-        "Tokens Processed": "18T",
-        "Change": "+8%",
+        "Tokens Processed": "16.9T",
+        "Change": "+1%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #1 | 处理总量: 18T | 环比变化: +8%"
+      "notes": "全球开发者调用量排名 #1 | 处理总量: 16.9T | 环比变化: +1%"
     },
     {
       "rank": 2,
       "model_name": "Hy4.1 flash",
       "normalized_model_name": "hy4.1-flash",
       "organization": "tencent",
-      "score": 4100,
+      "score": 4070,
       "metrics": {
         "Rank": 2,
-        "Tokens Processed": "4.1T",
-        "Change": "+18%",
+        "Tokens Processed": "4.07T",
+        "Change": "+7%",
         "Author": "tencent"
       },
-      "notes": "全球开发者调用量排名 #2 | 处理总量: 4.1T | 环比变化: +18%"
+      "notes": "全球开发者调用量排名 #2 | 处理总量: 4.07T | 环比变化: +7%"
     },
     {
       "rank": 3,
       "model_name": "DeepSeek V4.1 Flash 1017",
       "normalized_model_name": "deepseek-v4.1-flash-1017",
       "organization": "deepseek",
-      "score": 2890,
+      "score": 3020,
       "metrics": {
         "Rank": 3,
-        "Tokens Processed": "2.89T",
-        "Change": "-23%",
+        "Tokens Processed": "3.02T",
+        "Change": "-10%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #3 | 处理总量: 2.89T | 环比变化: -23%"
+      "notes": "全球开发者调用量排名 #3 | 处理总量: 3.02T | 环比变化: -10%"
     },
     {
       "rank": 4,
       "model_name": "DeepSeek V4.1 Flash",
       "normalized_model_name": "deepseek-v4.1-flash",
       "organization": "deepseek",
-      "score": 1260,
+      "score": 1080,
       "metrics": {
         "Rank": 4,
-        "Tokens Processed": "1.26T",
-        "Change": "-17%",
+        "Tokens Processed": "1.08T",
+        "Change": "-20%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.26T | 环比变化: -17%"
+      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.08T | 环比变化: -20%"
     },
     {
       "rank": 5,
       "model_name": "GPT-6 Luna",
       "normalized_model_name": "gpt-6-luna",
       "organization": "openai",
-      "score": 923,
+      "score": 1060,
       "metrics": {
         "Rank": 5,
-        "Tokens Processed": "923B",
-        "Change": "+8%",
+        "Tokens Processed": "1.06T",
+        "Change": "+23%",
         "Author": "openai"
       },
-      "notes": "全球开发者调用量排名 #5 | 处理总量: 923B | 环比变化: +8%"
+      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.06T | 环比变化: +23%"
     }
   ]
 }
