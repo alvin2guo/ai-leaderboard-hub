@@ -149,70 +149,70 @@
       "model_name": "DeepSeek V4.1 Flash 1214",
       "normalized_model_name": "deepseek-v4.1-flash-1214",
       "organization": "deepseek",
-      "score": 18400,
+      "score": 16300,
       "metrics": {
         "Rank": 1,
-        "Tokens Processed": "18.4T",
-        "Change": "-7%",
+        "Tokens Processed": "16.3T",
+        "Change": "-21%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #1 | 处理总量: 18.4T | 环比变化: -7%"
+      "notes": "全球开发者调用量排名 #1 | 处理总量: 16.3T | 环比变化: -21%"
     },
     {
       "rank": 2,
       "model_name": "DeepSeek V4.1 Flash 1017",
       "normalized_model_name": "deepseek-v4.1-flash-1017",
       "organization": "deepseek",
-      "score": 4100,
+      "score": 4060,
       "metrics": {
         "Rank": 2,
-        "Tokens Processed": "4.1T",
-        "Change": "+16%",
+        "Tokens Processed": "4.06T",
+        "Change": "+5%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #2 | 处理总量: 4.1T | 环比变化: +16%"
+      "notes": "全球开发者调用量排名 #2 | 处理总量: 4.06T | 环比变化: +5%"
     },
     {
       "rank": 3,
       "model_name": "Hy4.1 flash",
       "normalized_model_name": "hy4.1-flash",
       "organization": "tencent",
-      "score": 3740,
+      "score": 3370,
       "metrics": {
         "Rank": 3,
-        "Tokens Processed": "3.74T",
-        "Change": "-24%",
+        "Tokens Processed": "3.37T",
+        "Change": "-26%",
         "Author": "tencent"
       },
-      "notes": "全球开发者调用量排名 #3 | 处理总量: 3.74T | 环比变化: -24%"
+      "notes": "全球开发者调用量排名 #3 | 处理总量: 3.37T | 环比变化: -26%"
     },
     {
       "rank": 4,
       "model_name": "DeepSeek V4.1 Flash",
       "normalized_model_name": "deepseek-v4.1-flash",
       "organization": "deepseek",
-      "score": 1320,
+      "score": 1340,
       "metrics": {
         "Rank": 4,
-        "Tokens Processed": "1.32T",
-        "Change": "+16%",
+        "Tokens Processed": "1.34T",
+        "Change": "+5%",
         "Author": "deepseek"
       },
-      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.32T | 环比变化: +16%"
+      "notes": "全球开发者调用量排名 #4 | 处理总量: 1.34T | 环比变化: +5%"
     },
     {
       "rank": 5,
-      "model_name": "Kimi K3.1 Pro",
-      "normalized_model_name": "kimi-k3.1-pro",
-      "organization": "moonshotai",
-      "score": 1200,
+      "model_name": "GPT-6 Luna",
+      "normalized_model_name": "gpt-6-luna",
+      "organization": "openai",
+      "score": 1120,
       "metrics": {
         "Rank": 5,
-        "Tokens Processed": "1.2T",
-        "Change": "+74%",
-        "Author": "moonshotai"
+        "Tokens Processed": "1.12T",
+        "Change": "+12%",
+        "Author": "openai"
       },
-      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.2T | 环比变化: +74%"
+      "notes": "全球开发者调用量排名 #5 | 处理总量: 1.12T | 环比变化: +12%"
     }
   ]
 }
